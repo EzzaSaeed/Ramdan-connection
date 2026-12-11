@@ -1,4 +1,4 @@
-# 🌙 Ramadan Connect
+#  Ramadan Connect
 
 ### Connecting Communities Through Kindness, Sharing & Support
 
@@ -6,13 +6,13 @@ Ramadan Connect is a community-based web application built with Python and Strea
 
 The platform aims to make community support easier, more accessible, and organized by bringing help requests, meal sharing, and volunteer opportunities together in one place.
 
-## 🎯 Problem Statement
+##  Problem Statement
 
 During Ramadan, many people face challenges arranging Iftar meals, Sehri, groceries, and essential supplies. At the same time, many individuals and organizations want to help but struggle to identify people who need assistance.
 
 Ramadan Connect aims to bridge this gap through a simple digital platform.
 
-## 💡 Our Solution
+##  Our Solution
 
 Ramadan Connect provides a shared platform where:
 
@@ -21,7 +21,7 @@ Ramadan Connect provides a shared platform where:
 - Volunteers can register their interest in community activities.
 - Users can explore requests, meal offers, and volunteer registrations through a community board.
 
-## ✨ Features
+##  Features
 
 ### 1. Home Dashboard
 - Introduction to Ramadan Connect.
@@ -52,7 +52,7 @@ Ramadan Connect provides a shared platform where:
 - Learn about the platform's mission.
 - Understand its target audience and values.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -62,7 +62,7 @@ Ramadan Connect provides a shared platform where:
 | GitHub | Version control and source code hosting |
 | Streamlit Community Cloud | Application deployment |
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 ramadan-connect/
@@ -72,7 +72,7 @@ ramadan-connect/
 └── README.md
 ```
 
-## 👥 Target Audience
+##  Target Audience
 
 - University students living away from home.
 - Families needing food and grocery assistance.
@@ -80,7 +80,7 @@ ramadan-connect/
 - Restaurants and community kitchens.
 - Volunteers and community organizations.
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 The following features are planned for future versions:
 
